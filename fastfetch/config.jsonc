@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    {
+      "type": "host",
+      "format": "{family}"
+    },
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    {
+      "type": "cpu",
+      "temp": true
+    },
+    {
+      "type": "gpu",
+      "temp": true,
+      "format": "{name} - {temperature}"
+    },
+    "memory",
+    {
+      "type": "disk"
+    },
+    {
+      "type": "localip",
+      "key": "Local IP"
+    },
+    {
+      "type": "battery",
+      "key": "Battery",
+      "temp": true,
+      "format": "{status} | {capacity}{?capacity-bar} {capacity-bar}{?}"
+    },
+    {
+      "type": "poweradapter"
+    },
+    {
+      "type": "weather"
+    },
+    {
+      "type": "brightness",
+      "key": "Brightness",
+      "format": "{percentage}"
+    },
+    "break",
+    "colors"
+  ]
+}
