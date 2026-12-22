@@ -10,12 +10,15 @@ GIT_NVIM="$REPO_DIR/nvim/init.lua"
 GIT_UBUNTU="$REPO_DIR/ubuntu_terminal/.bash_aliases"
 GIT_VSCODE="$REPO_DIR/vscode/settings.json"
 GIT_BASHRC="$REPO_DIR/ubuntu_terminal/.bashrc"
+GIT_FASTFETCH="$REPO_DIR/fastfetch/config.jsonc"
 
 GIT="/home/$USERNAME/.gitconfig"
 NVIM="/home/$USERNAME/.config/nvim/init.lua"
 UBUNTU="/home/$USERNAME/.bash_aliases"
 VSCODE="/home/$USERNAME/.config/Code/User/settings.json"
 BASHRC="/home/$USERNAME/.bashrc"
+FASTFETCH="/home/$USERNAME/.config/fastfetch/config.jsonc"
+
 
 COMMITED=false
 
@@ -48,6 +51,7 @@ difference "$GIT_NVIM" "$NVIM" || true
 difference "$GIT_UBUNTU" "$UBUNTU" || true
 difference "$GIT_VSCODE" "$VSCODE" || true
 difference "$GIT_BASHRC" "$BASHRC" || true
+difference "$GIT_FASTFETCH" "$FASTFETCH" || true
 
 printf '\n'
 
