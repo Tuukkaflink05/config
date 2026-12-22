@@ -9,7 +9,7 @@ GIT_GIT="$REPO_DIR/git/.gitconfig"
 GIT_NVIM="$REPO_DIR/nvim/init.lua"
 GIT_UBUNTU="$REPO_DIR/ubuntu_terminal/.bash_aliases"
 GIT_VSCODE="$REPO_DIR/vscode/settings.json"
-GIT_BASHRC="$REPO_DIR/ubuntu_terminal/bashrc"
+GIT_BASHRC="$REPO_DIR/ubuntu_terminal/.bashrc"
 
 GIT="/home/$USERNAME/.gitconfig"
 NVIM="/home/$USERNAME/.config/nvim/init.lua"
